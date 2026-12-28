@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Self-Discipline Assessment · Mjojo Life After Matric</title>
+<meta name="description" content="Mjojo Life After Matric learner development assessment for Grades 10 to 12. Find out how you take charge of yourself, section by section, and get advice at the end.">
+<meta name="theme-color" content="#0B0910">
+<link rel="icon" href="../img/wordmark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{--ink:#0B0910;--ink-2:#14101C;--ink-3:#1D1828;--line:rgba(240,234,255,.12);--line-2:rgba(240,234,255,.22);--paper:#F3EFFA;--mute:#A59EB8;--dim:#6F6884;--stage:#8E63FF;--gold:#FFD62E;--blue:#3A86E0;--red:#F0393A;--green:#2BBD6B;
+--f-display:"Bricolage Grotesque","Arial Narrow",system-ui,sans-serif;--f-serif:"Instrument Serif",Georgia,serif;--f-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;--ease:cubic-bezier(.2,.7,.1,1);--c:var(--gold);--gut:max(20px,env(safe-area-inset-left,0px));--gut-r:max(20px,env(safe-area-inset-right,0px))}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{color-scheme:dark;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--paper);font:400 16px/1.55 var(--f-display);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(60vw 50vh at 85% -10%,color-mix(in srgb,var(--c) 18%,transparent),transparent 70%),radial-gradient(50vw 40vh at -10% 110%,rgba(142,99,255,.14),transparent 70%);transition:background 1s var(--ease)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+.mono{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+em{font-family:var(--f-serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
+.wrap{position:relative;z-index:1;max-width:880px;margin:0 auto;padding-left:var(--gut);padding-right:var(--gut-r)}
+
+/* header + progress tabs */
+.top{position:sticky;top:0;z-index:30;background:rgba(11,9,16,.78);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.bar1{display:flex;align-items:center;gap:14px;max-width:1120px;margin:0 auto;padding:12px var(--gut-r) 10px var(--gut)}
+.logo img{height:20px;width:auto;display:block}
+.bar1 .t{color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar1 .n{margin-left:auto;color:var(--paper);white-space:nowrap}
+.bar1 .n b{color:var(--c);font-weight:500;transition:color .6s}
+.tabs{display:flex;gap:4px;max-width:1120px;margin:0 auto;padding:0 var(--gut-r) 10px var(--gut);overflow-x:auto;scrollbar-width:none;scroll-behavior:smooth}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;display:flex;align-items:center;gap:8px;padding:6px 10px 6px 6px;border:1px solid transparent;border-radius:999px;background:none;cursor:pointer;color:var(--dim);transition:color .3s,background .3s,border-color .3s;white-space:nowrap}
+.tab i{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;font:500 11px/1 var(--f-mono);font-style:normal;border:1px solid var(--line-2);transition:background .4s var(--ease),color .4s,border-color .4s,transform .4s var(--ease)}
+.tab span{font-size:13px}
+.tab:disabled{cursor:default}
+.tab.done{color:var(--mute)}.tab.done i{background:var(--tc);border-color:var(--tc);color:var(--ink)}
+.tab.on{color:var(--paper);background:rgba(255,255,255,.06);border-color:var(--line)}.tab.on i{border-color:var(--tc);color:var(--tc);transform:scale(1.08)}
+.tab.on.done i{color:var(--ink)}
+.fill{height:2px;background:var(--line);position:relative}
+.fill i{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,var(--blue),var(--gold),var(--red),var(--green));transition:width .6s var(--ease)}
+@media(max-width:760px){.tab span{display:none}.tab.on span{display:inline}.bar1 .t{display:none}.tab{flex:0 0 auto}}
+
+/* pages */
+main{position:relative;z-index:1;min-height:70vh}
+.page{padding:clamp(40px,8vw,96px) 0 clamp(60px,10vw,120px)}
+.wipe{position:fixed;inset:0;z-index:60;pointer-events:none;transform:translateY(101%);background:var(--c)}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--mute)}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c)}
+h1,h2,h3{margin:0;font-weight:650;letter-spacing:-.035em;line-height:.98;text-wrap:balance}
+.h1{font-size:clamp(2.9rem,10vw,6.4rem)}
+.h2{font-size:clamp(2.2rem,7vw,4.4rem)}
+.h1 em,.h2 em{color:var(--c)}
+.lede{font-size:clamp(1.05rem,2.2vw,1.25rem);color:#D6D0E4;max-width:58ch;margin:22px 0 0}
+.panel{background:linear-gradient(180deg,var(--ink-2),rgba(20,16,28,.6));border:1px solid var(--line);border-radius:24px;padding:clamp(20px,4vw,32px);margin-top:22px}
+.panel h3{font-size:1.35rem;letter-spacing:-.02em;margin-bottom:6px}
+.muted{color:var(--mute)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.split .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.split .w>span{display:inline-block;transform:translateY(105%);transition:transform 1s var(--ease);transition-delay:calc(var(--i)*60ms + .1s)}
+.split.in .w>span{transform:none}
+
+/* start page */
+.dots{display:flex;gap:8px;margin:28px 0 0}
+.dots b{width:12px;height:12px;border-radius:50%;animation:hop 2.4s var(--ease) infinite;animation-delay:calc(var(--i)*.15s)}
+@keyframes hop{0%,60%,100%{transform:none}30%{transform:translateY(-9px)}}
+.marq{position:relative;z-index:1;overflow:hidden;border-block:1px solid var(--line);margin:clamp(40px,7vw,70px) 0 0;padding:14px 0;white-space:nowrap}
+.marq .row{display:inline-flex;gap:28px;font-size:clamp(1.6rem,5vw,3rem);font-weight:650;letter-spacing:-.03em;will-change:transform}
+.marq .row span{color:transparent;-webkit-text-stroke:1px var(--line-2)}
+.marq .row span:nth-child(5n+1){-webkit-text-stroke-color:var(--red)}.marq .row span:nth-child(5n+5){-webkit-text-stroke-color:var(--green)}
+.marq .row b{font:400 1em var(--f-serif);font-style:italic;color:var(--gold)}
+.legend{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:18px}
+.legend div{border:1px solid var(--line);border-radius:14px;padding:12px 6px;text-align:center}
+.legend b{display:block;font-size:1.5rem;font-weight:650;line-height:1}
+.legend span{display:block;font-size:12px;color:var(--mute);margin-top:6px;line-height:1.2}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fld{display:block;margin-top:18px}
+.fld>span{display:block;margin-bottom:8px;color:var(--mute)}
+input[type=text],input[type=date],select,textarea{width:100%;background:rgba(255,255,255,.03);border:1px solid var(--line-2);border-radius:14px;padding:14px 16px;font-size:16px;transition:border-color .25s,background .25s,box-shadow .25s;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--c);background:rgba(255,255,255,.05);box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 18%,transparent)}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),linear-gradient(135deg,var(--mute) 50%,transparent 50%);background-position:calc(100% - 22px) 52%,calc(100% - 16px) 52%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+select option{background:var(--ink-2)}
+textarea{resize:vertical;min-height:84px;line-height:1.5}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{flex:1;min-width:110px;position:relative}
+.seg input,.opt input,.day input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:block;text-align:center;padding:13px 10px;border:1px solid var(--line-2);border-radius:14px;cursor:pointer;transition:background .3s var(--ease),color .3s,border-color .3s}
+.seg label:hover span{border-color:var(--paper)}
+.seg input:checked+span{background:var(--paper);color:var(--ink);border-color:var(--paper);font-weight:600}
+.seg input:focus-visible+span,.opt input:focus-visible+span,.day input:focus-visible+span{outline:2px solid var(--gold);outline-offset:3px}
+.miss{animation:shake .45s}.miss input,.miss .seg span{border-color:var(--red)!important}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+
+/* section page */
+.shead{position:relative;padding-top:clamp(10px,3vw,30px)}
+.big{position:absolute;right:-.06em;top:-.18em;font-size:clamp(11rem,38vw,24rem);font-weight:800;line-height:.8;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--c) 70%,transparent);pointer-events:none;user-select:none;z-index:-1;will-change:transform;opacity:.85}
+.sn{display:flex;align-items:center;gap:14px;margin-top:26px;color:var(--mute)}
+.sn .track{flex:1;max-width:180px;height:3px;border-radius:3px;background:var(--line);overflow:hidden}
+.sn .track i{display:block;height:100%;width:0;background:var(--c);transition:width .5s var(--ease)}
+.qs{margin-top:clamp(34px,6vw,60px);display:grid;gap:16px}
+.q{position:relative;border:1px solid var(--line);border-radius:24px;padding:clamp(20px,4vw,30px);background:linear-gradient(180deg,var(--ink-2),rgba(20,16,28,.55));transition:border-color .5s,box-shadow .5s}
+.q.ok{border-color:color-mix(in srgb,var(--c) 45%,transparent)}
+.q.miss{border-color:var(--red)}
+.q .qn{display:flex;justify-content:space-between;align-items:center;color:var(--dim);margin-bottom:12px}
+.q .qn .chk{width:22px;height:22px;border-radius:50%;border:1px solid var(--line-2);display:grid;place-items:center;transition:background .4s var(--ease),border-color .4s}
+.q .qn .chk svg{width:12px;height:12px;stroke:var(--ink);stroke-width:3;fill:none;stroke-dasharray:20;stroke-dashoffset:20;transition:stroke-dashoffset .5s .15s var(--ease)}
+.q.ok .chk{background:var(--c);border-color:var(--c)}.q.ok .chk svg{stroke-dashoffset:0}
+.q p{margin:0 0 20px;font-size:clamp(1.15rem,2.6vw,1.45rem);line-height:1.3;letter-spacing:-.015em;font-weight:500}
+.scale{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.opt{position:relative}
+.opt span{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:72px;padding:10px 4px;border:1px solid var(--line-2);border-radius:16px;cursor:pointer;text-align:center;overflow:hidden;transition:border-color .3s,color .3s,transform .35s var(--ease)}
+.opt span::before{content:"";position:absolute;inset:0;background:var(--c);transform:scale(0);border-radius:50%;transition:transform .5s var(--ease),border-radius .5s;z-index:-1}
+.opt b{font-size:1.5rem;font-weight:650;line-height:1}
+.opt small{font-size:11.5px;line-height:1.15;color:var(--mute);transition:color .3s}
+.opt:hover span{border-color:var(--paper);transform:translateY(-2px)}
+.opt input:checked+span{border-color:var(--c);color:var(--on,var(--ink));transform:translateY(-3px)}
+.opt input:checked+span::before{transform:scale(1.6);border-radius:0}
+.opt input:checked+span small{color:var(--on,var(--ink))}
+.opt span{isolation:isolate}
+.nav2{display:flex;gap:12px;align-items:center;margin-top:30px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;border-radius:999px;border:1px solid transparent;cursor:pointer;font-size:16px;font-weight:600;text-decoration:none;transition:transform .3s var(--ease),background .3s,border-color .3s,opacity .3s,box-shadow .3s}
+.btn .arr{transition:transform .3s var(--ease)}
+.btn:hover .arr{transform:translateX(4px)}
+.btn-gold{background:linear-gradient(180deg,#FFE065,#FFC81F);color:#17120A;box-shadow:0 10px 34px -12px rgba(255,214,46,.65)}
+.btn-gold:hover{transform:translateY(-2px)}
+.btn-ghost{border-color:var(--line-2);color:var(--paper);background:rgba(255,255,255,.02)}
+.btn-ghost:hover{border-color:var(--paper)}
+.btn.wait{opacity:.45}
+.btn.pulse{animation:pulse 1.6s var(--ease) 2}
+@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(255,214,46,.12),0 10px 34px -12px rgba(255,214,46,.65)}}
+.hint{color:var(--mute);font-size:14px}
+.err{color:#FF8A8B;font-size:14px;min-height:1.4em;margin-top:12px}
+
+/* challenge */
+.cm{border:1px solid var(--line);border-radius:20px;padding:18px;margin-top:14px}
+.cm .h{display:flex;gap:12px;align-items:center;font-weight:600;margin-bottom:12px}
+.cm .h i{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--c);color:var(--ink);font:500 12px var(--f-mono);font-style:normal}
+.cm input[type=text]{margin-top:10px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:12px}
+.day{position:relative}
+.day span{display:block;text-align:center;padding:10px 0 8px;border:1px solid var(--line-2);border-radius:12px;cursor:pointer;transition:background .3s var(--ease),border-color .3s,color .3s}
+.day span small{display:block;font:500 9.5px var(--f-mono);letter-spacing:.08em;color:var(--dim);text-transform:uppercase}
+.day span b{font-weight:600}
+.day input:checked+span{background:var(--green);border-color:var(--green);color:var(--ink)}
+.day input:checked+span small{color:rgba(11,9,16,.6)}
+.rq{margin-top:20px}
+.rq label{display:block;margin-bottom:8px;font-weight:500}
+.rq.big label{font:400 clamp(1.5rem,4vw,2.1rem)/1.15 var(--f-serif);font-style:italic;color:var(--gold)}
+
+/* results */
+.rh{text-align:center}
+.ring{position:relative;width:min(260px,70vw);aspect-ratio:1;margin:34px auto 10px}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:10}
+.ring .bg{stroke:var(--line)}
+.ring .fg{stroke-linecap:round;transition:stroke-dashoffset 1.8s var(--ease)}
+.ring .mid{position:absolute;inset:0;display:grid;place-content:center}
+.ring .num{font-size:clamp(3.6rem,13vw,5.2rem);font-weight:700;letter-spacing:-.05em;line-height:.9}
+.ring .of{color:var(--mute);margin-top:6px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;border:1px solid var(--pc);color:var(--pc);font:500 12px var(--f-mono);letter-spacing:.1em;text-transform:uppercase}
+.pill::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--pc)}
+.rh .lede{margin:20px auto 0;text-align:center}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:40px}
+.duo .panel{margin:0;position:relative;overflow:hidden}
+.duo .panel .L{position:absolute;right:-8px;bottom:-34px;font-size:9rem;font-weight:800;line-height:1;color:transparent;-webkit-text-stroke:1px var(--k);opacity:.6}
+.duo .panel b{display:block;font-size:1.5rem;letter-spacing:-.02em;margin-top:10px;line-height:1.1;font-weight:650}
+.radar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center}
+.radar svg{width:100%;height:auto;overflow:visible}
+.radar text{fill:var(--mute);font:500 11px var(--f-mono);letter-spacing:.06em}
+.rows{display:grid;gap:16px}
+.row .t{display:flex;justify-content:space-between;gap:10px;margin-bottom:8px;font-size:15px}
+.row .t span:last-child{color:var(--mute);white-space:nowrap}
+.row .tr{height:8px;border-radius:8px;background:var(--line);overflow:hidden}
+.row .tr i{display:block;height:100%;width:0;border-radius:8px;background:var(--k);transition:width 1.4s var(--ease);transition-delay:var(--d,0s)}
+.adv{position:relative;border:1px solid var(--line);border-left:3px solid var(--k);border-radius:22px;padding:clamp(20px,4vw,28px);background:var(--ink-2);margin-top:14px}
+.adv.focus{border-color:var(--k);box-shadow:0 0 0 1px var(--k),0 20px 60px -30px var(--k)}
+.adv .hd{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.adv .hd .L{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--k);color:var(--kt);font-weight:700;font-size:1.2rem}
+.adv .hd h3{font-size:1.35rem;letter-spacing:-.02em}
+.adv .hd .pill{margin-left:auto}
+.adv p{margin:14px 0 0;color:#D6D0E4}
+.adv .try{margin-top:14px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.04);border:1px dashed var(--line-2)}
+.adv .try .mono{color:var(--k);display:block;margin-bottom:4px}
+.quote{text-align:center;padding:clamp(40px,8vw,80px) 0}
+.quote p{font:400 clamp(2rem,6vw,3.6rem)/1.08 var(--f-serif);font-style:italic;margin:16px auto 0;max-width:18ch;letter-spacing:-.01em}
+.quote p span{color:var(--gold)}
+.how{font-size:14.5px;color:var(--mute)}
+.how ul{margin:10px 0 0;padding-left:18px}
+.how li{margin:4px 0}
+.mt{margin-top:clamp(50px,8vw,90px)}
+.sec-t{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin-bottom:18px}
+.sec-t h2{font-size:clamp(1.7rem,4vw,2.4rem)}
+footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));color:var(--mute);font-size:14px}
+footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+footer img{height:18px;width:auto;display:block}
+footer a{color:var(--mute);text-decoration:none}footer a:hover{color:var(--paper)}
+
+@media(max-width:620px){.grid2,.duo,.radar{grid-template-columns:1fr}.scale{gap:5px}.opt span{min-height:66px;border-radius:13px}.opt small{font-size:10px}.opt b{font-size:1.3rem}.legend{gap:5px}.legend b{font-size:1.25rem}.legend span{font-size:10.5px}.nav2 .btn{flex:1}.adv .hd .pill{margin-left:0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}.rv,.split .w>span{opacity:1;transform:none}}
+@media print{.top,.nav2,.wipe,footer,.marq,body::before,body::after{display:none!important}body{background:#fff;color:#111}.panel,.adv,.q{background:#fff!important;border-color:#ccc!important;box-shadow:none!important;break-inside:avoid}.lede,.adv p,.muted,.how,.row .t span:last-child{color:#333!important}.rv{opacity:1!important;transform:none!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.ring .num{color:#111}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="bar1">
+    <a class="logo" href="https://mjojo.co.za/" aria-label="Mjojo Finance Play home"><img src="../img/wordmark.png" alt="Mjojo"></a>
+    <span class="t mono">Life After Matric · Self-Discipline Assessment</span>
+    <span class="n mono" id="stepn"></span>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="Assessment progress"></nav>
+  <div class="fill"><i id="fill"></i></div>
+</header>
+<main id="stage"></main>
+<div class="wipe" id="wipe"></div>
+<footer><div class="wrap"><img src="../img/wordmark.png" alt="Mjojo"><span>Mjojo Finance Play · Unlocking Financial Wisdom</span><span><a href="https://mjojo.co.za/">mjojo.co.za</a> · <a href="mailto:mjojofinanceplay@gmail.com">mjojofinanceplay@gmail.com</a></span></div></footer>
+<script>
+const SD={"sec":[{"k":"A","t":"Time management","e":"⏰","c":"#1c72c2","q":["I plan how I will spend my day.","I complete important tasks before spending time on entertainment.","I arrive on time for school, appointments and commitments.","I submit tasks and assignments before their deadlines."],"a":["Right now your day often runs you, instead of you running your day. That is a very common place to start, and small habits can change it quickly.","You manage your time well on some days but not on others. A simple daily routine will help you get good results more often.","You usually plan your day and meet your commitments. Keep protecting your study time, especially in busy exam months.","You plan well, arrive on time and meet deadlines. This habit will serve you at university, college or work."],"tr":"Each evening, write down the three most important things for tomorrow. Do the first one before you open social media."},{"k":"B","t":"Personal responsibility","e":"🤝","c":"#f0a000","q":["I take responsibility when I make mistakes.","I complete tasks without waiting for someone to remind me.","I keep promises and commitments I make to others.","I accept the consequences of my decisions."],"a":["You may often wait for reminders, or find it hard to own a mistake. Taking responsibility is a skill, and you can start practising it today.","You take responsibility some of the time. The next step is to do it even when nobody is watching or reminding you.","People can usually count on you. Keep owning your choices, especially when things go wrong.","You own your mistakes, keep your word and act without being reminded. That makes you someone people trust."],"tr":"Choose one task at home or school and finish it this week without anyone reminding you."},{"k":"C","t":"Focus and self-control","e":"🧠","c":"#e5484d","q":["I can concentrate on a task without constantly checking my phone.","I can resist peer pressure when it conflicts with my goals.","I finish what I start, even when it becomes difficult.","I can control impulsive spending and unnecessary purchases."],"a":["Your phone, your friends or the urge to spend may often pull you away from your goals. Changing your surroundings makes self-control much easier.","You can focus and say no at times, but distractions still win quite often. Planning ahead for temptation will help.","You usually stay focused and in control. Keep building on this when pressure from friends or adverts is strong.","You concentrate well, finish what you start and control impulse spending. That is real self-control."],"tr":"Put your phone on silent in another room for 25 minutes while you study. Before you buy something you did not plan for, wait 24 hours."},{"k":"D","t":"Emotional discipline and resilience","e":"💪","c":"#22a85f","q":["I remain calm when things do not go according to plan.","I can accept constructive criticism without becoming defensive.","When I experience disappointment, I find ways to move forward.","I ask for help when I need it instead of giving up."],"a":["Setbacks and criticism may feel heavy right now. Learning to pause, breathe and ask for help is a strength, not a weakness. If things feel too much, talk to a teacher, school counsellor or an adult you trust.","You bounce back sometimes, but disappointment can still knock you off course. Talking to someone you trust helps you recover faster.","You usually stay calm and keep going after a setback. Keep using feedback as a tool to grow.","You handle disappointment, accept feedback and ask for help when you need it. That resilience will carry you far."],"tr":"When something goes wrong this week, write down one thing you learned from it and one next step you will take."},{"k":"E","t":"Goal setting and consistency","e":"🎯","c":"#7b4fd6","q":["I have clear goals for what I want to achieve after matric.","I break big goals into smaller, manageable tasks.","I consistently work towards my goals, even when I am not motivated.","I regularly review my progress."],"a":["You may not have clear goals for after matric yet, and that is okay. Start by exploring what interests you and writing down one goal.","You have some goals, but working towards them is not a habit yet. Breaking them into small weekly steps will help.","You have goals and work towards them most of the time. Checking your progress every week will keep you on track.","You set clear goals, break them down and keep going even without motivation. That consistency turns plans into results."],"tr":"Write down one goal for after matric and three small steps for this month, such as researching a course, a bursary or a learnership."},{"k":"F","t":"Independent decision-making","e":"🧭","c":"#0f9aa8","q":["I think about the consequences before making important decisions.","I can make decisions without always depending on my friends.","I research opportunities before committing to them.","I can organise my responsibilities without relying on my parents or teachers to manage everything."],"a":["You may often rely on friends, parents or teachers to decide for you. Practising small decisions on your own builds confidence for the big ones.","You make some decisions on your own, but sometimes skip thinking through what could happen. Pausing to weigh up your options will help.","You usually think before you decide and do your own research. Keep checking opportunities carefully before you commit.","You think ahead, research opportunities and manage your own responsibilities. You are getting ready for life after matric."],"tr":"Before your next big decision, write down two options with the pros and cons of each. Check that any bursary, job or course offer is real before you share your details or pay money."}],"scale":["Never","Rarely","Sometimes","Often","Almost always"],"bands":[{"n":"Starting point","c":"#e5484d","r":"4 to 9"},{"n":"Developing","c":"#e09400","r":"10 to 13"},{"n":"Consistent","c":"#1c72c2","r":"14 to 17"},{"n":"Strong","c":"#22a85f","r":"18 to 20"}],"over":["You are at the start of your self-discipline journey, and every strong habit begins small. Pick your focus area below and practise it every day for the next seven days.","You have a good foundation and some habits are already working for you. Put your energy into your focus area and aim to stay consistent, even on days when you do not feel motivated.","You show self-discipline in most areas of your life. Keep strengthening your focus area so your good habits hold up under pressure.","You show strong self-discipline. Keep it up, and think about helping a friend build the same habits. Teaching others is a great way to stay consistent."],"ex":["Wake up at a consistent time.","Complete one important task before using social media.","Spend 30 minutes researching post-school opportunities.","Follow a daily study or learning timetable.","Record all money spent each day.","Complete a task without being reminded."],"ref":["Which commitment was easiest to maintain?","Which commitment was most difficult?","What distracted me?","What did I learn about myself?","What will I change next week?","When nobody is checking on you, can you still do what you said you would do?"]};
+(()=>{
+const API='https://mjojo-readiness.lsmontshiwa.workers.dev/self-discipline/submit';
+const KEY='mjojo-sd-v1';
+const COL=['#3A86E0','#FFD62E','#F0393A','#2BBD6B','#8E63FF','#5BB8FF'];
+const BC=['#F0393A','#FFD62E','#3A86E0','#2BBD6B'];
+const onC=c=>(c==='#FFD62E'||c==='#2BBD6B'||c==='#5BB8FF')?'#0B0910':'#fff';
+const STEPS=[{k:'start',l:'Start',s:'0',c:'#FFD62E'}].concat(SD.sec.map((s,i)=>({k:s.k,l:s.t,s:s.k,c:COL[i]})),[{k:'ch',l:'Challenge',s:'7',c:'#2BBD6B'},{k:'res',l:'Results',s:'R',c:'#FFD62E'}]);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const band=a=>a>=4.5?3:a>=3.5?2:a>=2.5?1:0;
+const today=new Date(Date.now()+72e5).toISOString().slice(0,10);
+let S={step:0,max:0,d:{name:'',school:'',grade:'',date:today,stage:''},a:Array(24).fill(null),cm:['',''],own:[false,false],days:[[],[],[]].map(()=>Array(7).fill(false)),ref:Array(6).fill(''),done:null};
+try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&Array.isArray(o.a)&&o.a.length===24)S=Object.assign(S,o)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const stage=$('#stage'),tabs=$('#tabs');
+const split=t=>t.split(' ').map((w,i)=>'<span class="w"><span style="--i:'+i+'">'+w+'</span></span>').join(' ');
+
+/* tabs */
+tabs.innerHTML=STEPS.map((s,i)=>'<button class="tab" type="button" data-i="'+i+'" style="--tc:'+s.c+'"><i>'+(i===0?'&#9679;':i===STEPS.length-1?'&#10003;':s.s)+'</i><span>'+(i>0&&i<7?s.k+' · ':'')+esc(s.l)+'</span></button>').join('');
+tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b||b.disabled)return;go(+b.dataset.i)});
+const secDone=i=>S.a.slice(i*4,i*4+4).every(v=>v!==null);
+const detailsOk=()=>S.d.name.trim()&&S.d.school.trim()&&S.d.grade&&S.d.stage;
+const stepDone=i=>i===0?!!detailsOk():i<7?secDone(i-1):i===7?!!S.done:!!S.done;
+function paintTabs(){
+  $$('.tab',tabs).forEach((b,i)=>{b.classList.toggle('on',i===S.step);b.classList.toggle('done',stepDone(i)&&i!==8);
+    b.disabled=S.done?i!==8:(i>S.max||i===8);b.setAttribute('aria-current',i===S.step?'step':'false')});
+  const n=S.a.filter(v=>v!==null).length;$('#fill').style.width=(S.done?100:(n/24*92+(detailsOk()?4:0)))+'%';
+  $('#stepn').innerHTML=S.step===8?'<b>Your results</b>':'Step <b>'+String(S.step+1).padStart(2,'0')+'</b> / 08';
+  const on=$('.tab.on',tabs);if(on)tabs.scrollTo({left:on.offsetLeft-tabs.clientWidth/2+on.offsetWidth/2,behavior:reduce?'auto':'smooth'});
+  document.documentElement.style.setProperty('--c',STEPS[S.step].c);
+}
+
+/* pages */
+function pStart(){
+  const row='<span>Never</span><b>&middot;</b><span>Rarely</span><b>&middot;</b><span>Sometimes</span><b>&middot;</b><span>Often</span><b>&middot;</b><span>Almost always</span><b>&middot;</b>';
+  return '<section class="page"><div class="wrap"><p class="eyebrow mono rv">Mjojo Life After Matric · Grades 10 to 12</p>'+
+  '<h1 class="h1 split" style="margin-top:22px">'+split('Taking charge')+' <span class="w"><span style="--i:2"><em>of myself.</em></span></span></h1>'+
+  '<p class="lede rv" style="--d:.2s">A learner development assessment in six short parts. Answer honestly, one section at a time, and at the end you get your scores and advice made for you.</p>'+
+  '<div class="dots rv" style="--d:.3s" aria-hidden="true">'+COL.slice(0,4).map((c,i)=>'<b style="background:'+c+';--i:'+i+'"></b>').join('')+'</div></div>'+
+  '<div class="marq" aria-hidden="true"><div class="row" id="mq">'+row+row+row+row+'</div></div>'+
+  '<div class="wrap"><div class="panel rv"><p class="mono muted" style="margin:0 0 10px">Instructions</p><h3>There are no right or wrong answers.</h3><p class="muted" style="margin:8px 0 0">Read each statement and tick the answer that most honestly describes how you behave now. This is about understanding yourself, not impressing your facilitator. Answer with your own circumstances in mind.</p>'+
+  '<div class="legend">'+SD.scale.map((s,i)=>'<div><b>'+(i+1)+'</b><span>'+s+'</span></div>').join('')+'</div></div>'+
+  '<div class="panel rv" id="det"><p class="mono muted" style="margin:0 0 10px">Learner details</p><h3>About you</h3>'+
+  '<div class="grid2"><label class="fld" id="f-name"><span>Learner name or identification code</span><input type="text" id="nm" maxlength="80" autocomplete="off" value="'+esc(S.d.name)+'"></label><label class="fld" id="f-school"><span>School</span><input type="text" id="sc" maxlength="100" autocomplete="off" value="'+esc(S.d.school)+'"></label></div>'+
+  '<div class="fld" id="f-grade"><span>Grade</span><div class="seg">'+['10','11','12'].map(g=>'<label><input type="radio" name="gr" value="'+g+'"'+(S.d.grade===g?' checked':'')+'><span>Grade '+g+'</span></label>').join('')+'</div></div>'+
+  '<div class="grid2"><label class="fld"><span>Date</span><input type="date" id="dt" value="'+esc(S.d.date)+'"></label>'+
+  '<div class="fld" id="f-stage"><span>Assessment stage</span><div class="seg">'+[['pre','Pre-assessment'],['post','Post-assessment']].map(x=>'<label><input type="radio" name="st" value="'+x[0]+'"'+(S.d.stage===x[0]?' checked':'')+'><span>'+x[1]+'</span></label>').join('')+'</div></div></div>'+
+  '<p class="hint" style="margin:18px 0 0">You can use an identification code from your facilitator instead of your name. When you finish, your answers and these details are saved for your Mjojo facilitator to view.</p></div>'+
+  '<div class="nav2 rv"><button class="btn btn-gold" type="button" data-next>Begin with Section A <span class="arr">&rarr;</span></button></div><p class="err" id="err" role="alert"></p></div></section>';
+}
+function pSec(i){
+  const s=SD.sec[i],c=COL[i],nxt=i<5?'Next: '+SD.sec[i+1].t:'Next: The 7-Day Challenge';
+  return '<section class="page" style="--on:'+onC(c)+'"><div class="wrap"><div class="shead"><div class="big" aria-hidden="true">'+s.k+'</div>'+
+  '<p class="eyebrow mono rv">Section '+s.k+' of F</p><h2 class="h2 split" style="margin-top:18px">'+split(s.t)+'</h2>'+
+  '<div class="sn mono rv" style="--d:.25s"><span id="cnt">0 of 4</span><span class="track"><i id="trk"></i></span></div></div>'+
+  '<div class="qs">'+s.q.map((q,j)=>{const n=i*4+j;return '<div class="q rv'+(S.a[n]?' ok':'')+'" id="q'+n+'" role="radiogroup" aria-label="'+esc(q)+'"><div class="qn mono"><span>'+String(j+1).padStart(2,'0')+' / 04</span><span class="chk"><svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6"/></svg></span></div><p>'+q+'</p><div class="scale">'+
+    SD.scale.map((w,v)=>'<label class="opt"><input type="radio" name="a'+n+'" value="'+(v+1)+'"'+(S.a[n]===v+1?' checked':'')+'><span><b>'+(v+1)+'</b><small>'+w+'</small></span></label>').join('')+'</div></div>'}).join('')+'</div>'+
+  '<div class="nav2"><button class="btn btn-ghost" type="button" data-back><span>&larr;</span> Back</button><button class="btn btn-gold" type="button" data-next>'+nxt+' <span class="arr">&rarr;</span></button></div><p class="err" id="err" role="alert"></p></div></section>';
+}
+function pCh(){
+  return '<section class="page"><div class="wrap"><p class="eyebrow mono rv">Part two · Optional</p><h2 class="h2 split" style="margin-top:18px">'+split('The 7-Day')+' <span class="w"><span style="--i:2"><em>Discipline Challenge</em></span></span></h2>'+
+  '<p class="lede rv" style="--d:.2s">My word. My commitment. My responsibility.</p>'+
+  '<div class="panel rv"><p style="margin:0">Practise three personal commitments over seven days. The first is your 7-minute morning routine; choose the other two. Choose ones that are realistic in your circumstances.</p><p class="hint" style="margin:10px 0 0">If you have not done your seven days yet, you can leave this page empty and still see your results. Tick each day you keep a commitment.</p>'+
+  [0,1,2].map(i=>'<div class="cm"><div class="h"><i>'+(i+1)+'</i>'+(i?'My commitment':'My 7-minute morning routine')+'</div>'+
+    (i?'<select id="cs'+i+'" aria-label="Commitment '+(i+1)+'"><option value="">Choose a commitment</option>'+SD.ex.map(x=>'<option'+(!S.own[i-1]&&S.cm[i-1]===x?' selected':'')+'>'+esc(x)+'</option>').join('')+'<option value="own"'+(S.own[i-1]?' selected':'')+'>Write my own</option></select><input type="text" id="co'+i+'" maxlength="120" placeholder="My own commitment" aria-label="My own commitment '+(i+1)+'" value="'+(S.own[i-1]?esc(S.cm[i-1]):'')+'"'+(S.own[i-1]?'':' hidden')+'>':'')+
+    '<div class="days">'+[0,1,2,3,4,5,6].map(d=>'<label class="day"><input type="checkbox" data-c="'+i+'" data-d="'+d+'"'+(S.days[i][d]?' checked':'')+'><span><small>Day</small><b>'+(d+1)+'</b></span></label>').join('')+'</div></div>').join('')+'</div>'+
+  '<div class="panel rv"><p class="mono muted" style="margin:0 0 10px">Reflection</p>'+SD.ref.map((q,i)=>'<div class="rq'+(i===5?' big':'')+'"><label for="r'+i+'">'+q+'</label><textarea id="r'+i+'" rows="'+(i===5?3:2)+'" maxlength="1000">'+esc(S.ref[i])+'</textarea></div>').join('')+'</div>'+
+  '<div class="nav2 rv"><button class="btn btn-ghost" type="button" data-back><span>&larr;</span> Back</button><button class="btn btn-gold" type="button" id="go">See my results <span class="arr">&rarr;</span></button></div><p class="err" id="err" role="alert"></p></div></section>';
+}
+function pRes(){
+  const a=S.a,s=SD.sec.map((x,i)=>a.slice(i*4,i*4+4).reduce((p,v)=>p+v,0)),t=s.reduce((p,v)=>p+v,0),tb=band(t/24),sb=s.map(v=>band(v/4)),B=SD.bands;
+  const ord=s.map((v,i)=>i),hi=ord.slice().sort((x,y)=>s[y]-s[x]||x-y)[0],lo=ord.slice().sort((x,y)=>s[x]-s[y]||x-y)[0],same=s.every(v=>v===s[0]);
+  const R=88,C=2*Math.PI*R;
+  let h='<section class="page"><div class="wrap"><div class="rh"><p class="eyebrow mono rv" style="justify-content:center">Your self-discipline profile</p><h2 class="h2 split" style="margin-top:18px">'+split('Well done,')+' <span class="w"><span style="--i:2"><em>'+esc(S.d.name)+'</em></span></span></h2>'+
+  '<div class="ring rv" style="--d:.2s"><svg viewBox="0 0 200 200"><circle class="bg" cx="100" cy="100" r="'+R+'"/><circle class="fg" id="fg" cx="100" cy="100" r="'+R+'" stroke="'+BC[tb]+'" stroke-dasharray="'+C+'" stroke-dashoffset="'+C+'"/></svg><div class="mid"><span class="num" id="num" data-t="'+t+'">0</span><span class="of mono">out of 120</span></div></div>'+
+  '<span class="pill rv" style="--pc:'+BC[tb]+';--d:.35s">'+B[tb].n+'</span><p class="lede rv" style="--d:.4s">'+SD.over[tb]+'</p></div>';
+  if(!same)h+='<div class="duo">'+[[hi,'Your strongest area'],[lo,'Your focus area']].map((x,k)=>'<div class="panel rv" style="--k:'+COL[x[0]]+';--d:'+(k*.12)+'s"><span class="L" aria-hidden="true">'+SD.sec[x[0]].k+'</span><p class="mono muted" style="margin:0">'+x[1]+'</p><b>'+SD.sec[x[0]].t+'</b><p class="muted" style="margin:6px 0 0">'+s[x[0]]+' / 20</p></div>').join('')+'</div>';
+  const cx=150,cy=150,rr=105,pt=(i,f)=>{const ang=-Math.PI/2+i*Math.PI/3;return [cx+Math.cos(ang)*rr*f,cy+Math.sin(ang)*rr*f]};
+  const grid=[.25,.5,.75,1].map(f=>'<polygon points="'+[0,1,2,3,4,5].map(i=>pt(i,f).join(',')).join(' ')+'" fill="none" stroke="rgba(240,234,255,.1)"/>').join('')+[0,1,2,3,4,5].map(i=>'<line x1="'+cx+'" y1="'+cy+'" x2="'+pt(i,1)[0]+'" y2="'+pt(i,1)[1]+'" stroke="rgba(240,234,255,.08)"/>').join('');
+  const labs=[0,1,2,3,4,5].map(i=>{const p=pt(i,1.2);return '<text x="'+p[0]+'" y="'+(p[1]+4)+'" text-anchor="middle">'+SD.sec[i].k+' '+s[i]+'</text>'}).join('');
+  const dotz=[0,1,2,3,4,5].map(i=>'<circle class="rd" data-i="'+i+'" r="4.5" fill="'+COL[i]+'" cx="'+cx+'" cy="'+cy+'"/>').join('');
+  h+='<div class="mt"><div class="sec-t rv"><h2>Your scores <em>by section</em></h2><span class="mono muted">Each out of 20</span></div><div class="radar"><svg viewBox="0 0 300 300" class="rv" id="radar" data-s="'+s.join(',')+'">'+grid+'<polygon id="rpoly" points="'+Array(6).fill(cx+','+cy).join(' ')+'" fill="rgba(255,214,46,.16)" stroke="#FFD62E" stroke-width="2" stroke-linejoin="round"/>'+dotz+labs+'</svg>'+
+  '<div class="rows">'+SD.sec.map((x,i)=>'<div class="row rv" style="--k:'+COL[i]+';--d:'+(i*.07)+'s"><div class="t"><span>'+x.k+'. '+x.t+'</span><span>'+s[i]+' / 20 · '+B[sb[i]].n+'</span></div><div class="tr"><i data-w="'+(s[i]/20*100)+'"></i></div></div>').join('')+'</div></div></div>';
+  const ix=same?ord:[lo].concat(ord.filter(i=>i!==lo));
+  h+='<div class="mt"><div class="sec-t rv"><h2>Your <em>advice</em></h2><span class="mono muted">'+(same?'Six sections':'Focus area first')+'</span></div>'+ix.map((i,k)=>{const x=SD.sec[i];return '<div class="adv rv'+(i===lo&&!same?' focus':'')+'" style="--k:'+COL[i]+';--kt:'+onC(COL[i])+';--d:'+(k*.05)+'s"><div class="hd"><span class="L">'+x.k+'</span><div><p class="mono muted" style="margin:0 0 4px">'+(i===lo&&!same?'Start here · ':'')+s[i]+' / 20</p><h3>'+x.t+'</h3></div><span class="pill" style="--pc:'+BC[sb[i]]+'">'+B[sb[i]].n+'</span></div><p>'+x.a[sb[i]]+'</p><div class="try"><span class="mono">Try this</span>'+x.tr+'</div></div>'}).join('')+'</div>';
+  const kept=S.days.reduce((p,d)=>p+d.filter(Boolean).length,0);
+  h+='<div class="mt"><div class="sec-t rv"><h2>Your 7-Day <em>Challenge</em></h2>'+(kept?'<span class="mono muted">'+kept+' of 21 days</span>':'')+'</div><div class="panel rv" style="margin:0">';
+  if(kept){const L=['My 7-minute morning routine',S.cm[0],S.cm[1]];h+='<div class="rows">'+L.map((l,i)=>i&&!l&&!S.days[i].some(Boolean)?'':'<div class="row" style="--k:#2BBD6B"><div class="t"><span>'+(i+1)+'. '+esc(l||'My commitment')+'</span><span>'+S.days[i].filter(Boolean).length+' / 7 days</span></div><div class="tr"><i data-w="'+(S.days[i].filter(Boolean).length/7*100)+'"></i></div></div>').join('')+'</div><p class="muted" style="margin:18px 0 0">'+(kept>=17?'Excellent. You showed that you can keep your word to yourself.':kept>=10?'Good effort. Look at the days you missed and plan for what got in the way.':'Every day you kept counts. Start again this week with the commitment that felt easiest.')+'</p>'}
+  else h+='<p style="margin:0">Commitment 1 is your 7-minute morning routine. For one of your other two commitments, try this from your focus area:</p><div class="adv" style="--k:'+COL[lo]+';margin-top:14px"><div class="try" style="margin:0"><span class="mono">'+SD.sec[lo].k+' · '+SD.sec[lo].t+'</span>'+SD.sec[lo].tr+'</div></div>';
+  h+='</div></div>';
+  h+='<div class="mt panel how rv"><p class="mono" style="margin:0;color:var(--paper)">How your scores work</p><ul><li>Each statement scores 1 (Never) to 5 (Almost always).</li><li>Each section has 4 statements, so it is out of 20. All six sections add up to 120.</li><li>Section bands: '+B.map(b=>b.n+' '+b.r).join(', ')+'.</li><li>Overall bands: Starting point 24 to 59, Developing 60 to 83, Consistent 84 to 107, Strong 108 to 120.</li></ul></div>';
+  h+='<div class="quote"><p class="mono muted rv">Mjojo Life After Matric</p><p class="rv" style="--d:.1s">When nobody is checking on you, can you still do <span>what you said you would do?</span></p></div>';
+  h+='<div class="nav2" style="justify-content:center"><button class="btn btn-gold" type="button" id="print">Save or print my results</button><button class="btn btn-ghost" type="button" id="again">Start a new assessment</button></div></div></section>';
+  return h;
+}
+const PAGES=i=>i===0?pStart():i<7?pSec(i-1):i===7?pCh():pRes();
+
+/* reveal + scroll effects */
+let io;
+function observe(){
+  if(io)io.disconnect();
+  io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.classList.add('in');io.unobserve(el);
+    if(el.classList.contains('row'))$$('.tr i',el).forEach(x=>x.style.width=x.dataset.w+'%');
+    if(el.classList.contains('ring'))runRing();if(el.id==='radar')runRadar(el);
+    if(el.classList.contains('panel'))$$('.row .tr i',el).forEach(x=>x.style.width=x.dataset.w+'%')}),{rootMargin:'0px 0px -6% 0px'});
+  $$('.rv,.split',stage).forEach(el=>io.observe(el));
+}
+function runRing(){const fg=$('#fg'),num=$('#num');if(!fg)return;const t=+num.dataset.t,C=+fg.getAttribute('stroke-dasharray');requestAnimationFrame(()=>fg.style.strokeDashoffset=C*(1-t/120));if(reduce){num.textContent=t;return}const st=performance.now();const tick=n=>{const p=Math.max(0,Math.min(1,(n-st)/1700));num.textContent=Math.round(t*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}
+function runRadar(svg){const s=svg.dataset.s.split(',').map(Number),cx=150,cy=150,rr=105,poly=$('#rpoly'),dots=$$('.rd',svg);const st=performance.now();
+  const draw=f=>{const P=s.map((v,i)=>{const ang=-Math.PI/2+i*Math.PI/3,k=v/20*f;return [cx+Math.cos(ang)*rr*k,cy+Math.sin(ang)*rr*k]});poly.setAttribute('points',P.map(p=>p.join(',')).join(' '));dots.forEach((d,i)=>{d.setAttribute('cx',P[i][0]);d.setAttribute('cy',P[i][1])})};
+  if(reduce){draw(1);return}const tick=n=>{const p=Math.max(0,Math.min(1,(n-st)/1400)),e=1-Math.pow(1-p,4);draw(e);if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}
+let lastY=scrollY,vel=0,mx=0;
+function loop(){
+  const y=scrollY;vel=vel*.9+(y-lastY)*.1;lastY=y;
+  const big=$('.big',stage);if(big)big.style.transform='translate3d(0,'+(y*.35)+'px,0) rotate('+(y*.01)+'deg)';
+  const mq=$('#mq');if(mq){mx-=(.6+Math.abs(vel)*.25);const w=mq.scrollWidth/4;if(-mx>w)mx+=w;mq.style.transform='translate3d('+mx+'px,0,0)'}
+  requestAnimationFrame(loop);
+}
+if(!reduce)requestAnimationFrame(loop);
+
+/* rendering + navigation */
+function render(){stage.innerHTML=PAGES(S.step);paintTabs();bind();observe();if(S.step>0&&S.step<7)paintSec(S.step-1)}
+let busy=false;
+function go(i,force){
+  if(busy||i===S.step)return;
+  if(!force&&i>S.step){for(let k=S.step;k<i;k++){if(!validate(k))return}}
+  busy=true;const wipe=$('#wipe'),c=STEPS[i].c;
+  const swap=()=>{S.step=i;S.max=Math.max(S.max,i);save();render();scrollTo({top:0,behavior:'instant'})};
+  if(reduce||!wipe.animate){swap();busy=false;return}
+  wipe.style.background=c;
+  const an=wipe.animate([{transform:'translateY(101%)'},{transform:'translateY(0)'}],{duration:420,easing:'cubic-bezier(.7,0,.3,1)',fill:'forwards'});
+  an.onfinish=()=>{swap();wipe.animate([{transform:'translateY(0)'},{transform:'translateY(-101%)'}],{duration:520,easing:'cubic-bezier(.7,0,.3,1)',fill:'forwards'}).onfinish=()=>{wipe.getAnimations().forEach(a=>a.cancel());wipe.style.transform='translateY(101%)';busy=false}};
+}
+function say(t){const e=$('#err');if(e)e.textContent=t}
+function validate(k){
+  if(k===0){if(detailsOk())return true;if(S.step!==0)return false;say('Please fill in your name or code, school, grade and assessment stage.');
+    [['f-name',!S.d.name.trim()],['f-school',!S.d.school.trim()],['f-grade',!S.d.grade],['f-stage',!S.d.stage]].forEach(([id,bad])=>{const el=$('#'+id);if(el&&bad){el.classList.remove('miss');void el.offsetWidth;el.classList.add('miss')}});
+    const f=$('.miss');if(f)f.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});return false}
+  if(k>=1&&k<=6){if(secDone(k-1))return true;if(S.step!==k)return false;const m=[0,1,2,3].map(j=>(k-1)*4+j).filter(n=>S.a[n]===null);
+    say('Please answer '+(m.length===1?'the statement':'the '+m.length+' statements')+' marked in red.');m.forEach(n=>{const q=$('#q'+n);q.classList.remove('miss');void q.offsetWidth;q.classList.add('miss')});
+    $('#q'+m[0]).scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});return false}
+  return true;
+}
+function paintSec(i){const n=[0,1,2,3].filter(j=>S.a[i*4+j]!==null).length;const c=$('#cnt'),t=$('#trk');if(c)c.textContent=n+' of 4';if(t)t.style.width=(n/4*100)+'%';
+  const b=$('[data-next]');if(b)b.classList.toggle('wait',n<4)}
+function bind(){
+  stage.onchange=null;stage.oninput=null;
+  const nx=$('[data-next]');if(nx)nx.onclick=()=>go(S.step+1);
+  const bk=$('[data-back]');if(bk)bk.onclick=()=>go(S.step-1,true);
+  if(S.step===0){
+    const up=()=>{S.d.name=$('#nm').value;S.d.school=$('#sc').value;S.d.date=$('#dt').value;S.d.grade=(($('input[name=gr]:checked')||{}).value)||'';S.d.stage=(($('input[name=st]:checked')||{}).value)||'';save();paintTabs();say('')};
+    stage.oninput=up;stage.onchange=up;
+    $$('input[name=gr],input[name=st]').forEach(r=>r.addEventListener('change',()=>{const f=r.closest('.fld');if(f)f.classList.remove('miss')}));
+    $$('#nm,#sc').forEach(x=>x.addEventListener('input',()=>x.closest('.fld').classList.remove('miss')));
+  }
+  if(S.step>0&&S.step<7){const i=S.step-1;
+    stage.onchange=(e=>{const t=e.target;if(!t.name||t.name[0]!=='a')return;const n=+t.name.slice(1);S.a[n]=+t.value;save();
+      const q=$('#q'+n);q.classList.add('ok');q.classList.remove('miss');paintSec(i);paintTabs();say('');
+      setTimeout(()=>{const nxt=[0,1,2,3].map(j=>i*4+j).find(m=>S.a[m]===null);
+        if(nxt!==undefined){if(nxt>n){const el=$('#q'+nxt),r=el.getBoundingClientRect();if(r.top>innerHeight*.55)scrollBy({top:r.top-innerHeight*.28,behavior:reduce?'auto':'smooth'})}}
+        else{const b=$('[data-next]');b.classList.remove('pulse');void b.offsetWidth;b.classList.add('pulse');const r=b.getBoundingClientRect();if(r.bottom>innerHeight-20)scrollBy({top:r.bottom-innerHeight+90,behavior:reduce?'auto':'smooth'})}},260)});
+  }
+  if(S.step===7){
+    stage.onchange=(e=>{const t=e.target;
+      if(t.dataset.c!==undefined){S.days[+t.dataset.c][+t.dataset.d]=t.checked}
+      if(t.tagName==='SELECT'){const k=+t.id.slice(2)-1,o=$('#co'+(k+1));S.own[k]=t.value==='own';o.hidden=!S.own[k];S.cm[k]=S.own[k]?o.value.trim():t.value;if(S.own[k])o.focus()}
+      save()});
+    stage.oninput=(e=>{const t=e.target;if(t.id&&t.id.startsWith('co')){S.cm[+t.id.slice(2)-1]=t.value.trim()}if(t.id&&t.id[0]==='r'&&t.tagName==='TEXTAREA'){S.ref[+t.id.slice(1)]=t.value}save()});
+    $('#go').onclick=submit;
+  }
+  if(S.step===8){$('#print').onclick=()=>print();$('#again').onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()}}
+}
+async function submit(){
+  const b=$('#go');if(!detailsOk()){go(0,true);return}
+  const first=S.a.findIndex(v=>v===null);if(first>=0){go(1+Math.floor(first/4),true);return}
+  b.disabled=true;b.innerHTML='Calculating your results&hellip;';say('');
+  try{const r=await fetch(API,{method:'POST',headers:{'content-type':'text/plain;charset=utf-8'},body:JSON.stringify({name:S.d.name.trim(),school:S.d.school.trim(),grade:S.d.grade,date:S.d.date,stage:S.d.stage,a:S.a,cm:S.cm.map(x=>x.trim()),days:S.days,ref:S.ref.map(x=>x.trim())})});
+    if(!r.ok)throw 0;S.done=new Date().toISOString();save();go(8,true)}
+  catch(e){b.disabled=false;b.innerHTML='See my results <span class="arr">&rarr;</span>';say('Sorry, your answers did not send. Check your connection and press the button again.')}
+}
+if(S.done)S.step=8;
+render();
+})();
+</script>
+</body>
+</html>
